@@ -4,8 +4,7 @@ from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 from typing import Literal
 
-from agents import Agent, Runner
-from agents.decorators import tool
+from agents import Agent, Runner, function_tool
 
 
 load_dotenv()
@@ -100,7 +99,7 @@ KNOWLEDGE_BASE = [
 # AGENT TOOL
 # -----------------------------
 
-@tool
+@function_tool
 def search_knowledge_base(query: str) -> str:
     """Search the support knowledge base for relevant known issues."""
 
