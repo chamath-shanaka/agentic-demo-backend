@@ -1,7 +1,10 @@
 {
   "cSpell.words": [
+    "autoflush",
     "pycache",
     "pytest",
+    "sessionmaker",
+    "TRIAGING",
     "venv"
   ]
 }
